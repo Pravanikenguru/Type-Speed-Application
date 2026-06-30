@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(32, 31, 17)
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display:flex;
+    padding-top:50px;
+    height:100vh;
+    margin:0%;
+}
+.container{
+    background-color: rgb(230, 171, 171);
+    padding: 30px;
+    border-radius: 12%;
+    height:30%;
+    width:100%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 4px 20px rosybrown;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(6, 6, 6);
+}
+textarea[id="inputBox"]{
+    width:70%;
+    padding:10px;
+    background-color: whitesmoke;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    font-size: 15px;
+    cursor:text;
+}
+.info p[id="Time"] {
+    background-color: rgb(146, 176, 202);
+    width: 40%;
+    box-shadow: 0 0px 5px black ;
+    text-align: center;
+    cursor:pointer;
+    font-family:sans-serif;
+}
+.info p[id="Span"]{
+    background-color: rgb(146, 176, 202);
+    width: 40%;
+    box-shadow: 0 0px 5px black ;
+    text-align: center;
+    cursor:pointer;
+    font-family:sans-serif;
+}
+.botton[id="button"]{
+    background-color: rgb(228, 191, 164);
+}
